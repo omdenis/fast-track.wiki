@@ -30,7 +30,7 @@ I perceive myself as a very untalented student. And I tackle my slowness and ina
 
 * Students: when I asked students about FastTrack protocols they were exciting and saw potential applying them.
 
-* Teachers: Here, I've felt doubt, and sometimes even conservative remarks of "I know better." I fully understand that my month-long experience as a novice doesn't allow me to see the entire picture, and perhaps later I will find that FastTrack is not an effective method. However, by applying these protocols, I have already received questions from my classmates like "how do you learn so quickly?" And during one of the lessons, when the teacher demonstrated a new complex figure, he noted, "you're doing well with this" (but maybe I'm mistaking wishful thinking for reality).
+* Teachers: Here, I've felt doubt, and sometimes even conservative remarks of "I know better how to teach. If you did not catch the first time, just sign up for my class again" I fully understand that my month-long experience as a novice doesn't allow me to see the entire picture, and perhaps later I will find that FastTrack is not an effective method. However, by applying these protocols, I have already received questions from my classmates like "how do you learn so quickly?" And during one of the lessons, when the teacher demonstrated a new complex figure, he noted, "you're doing well with this" (but maybe I'm mistaking wishful thinking for reality).
 
 ## License
 
