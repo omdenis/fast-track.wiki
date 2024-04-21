@@ -24,6 +24,18 @@ The FastTrack method was invented after getting 1 month of lessons from differen
 
 **Current status: under development.** The current version of the FAST TRACK method is under development. You can participate by applying the recommended practices in your classes and by suggesting your ideas for improving the method. If any practices prove to be ineffective, please be sure to write to me for refinement or exclusion from the FAST TRACK method.
 
+## Validation
+
+* Students: when I asked students about FastTrack protocols they were exciting and saw potential applying them.
+
+* Teachers: Here, I've felt doubt, and sometimes even conservative remarks of "I know better." I fully understand that my month-long experience as a novice doesn't allow me to see the entire picture, and perhaps later I will find that FastTrack is not an effective method. However, by applying these protocols, I have already received questions from my classmates like "how do you learn so quickly?" And during one of the lessons, when the teacher demonstrated a new complex figure, he noted, "you're doing well with this" (but maybe I'm mistaking wishful thinking for reality).
+
 ## License
 
 The FastTrack is distributed under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. For exact terms see http://www.gnu.org/licenses/. The FastTrack method is considered as source code under that agreement.
+
+* If you are using on of the protocols or variation from it, you has to put FastTrack label into your promotion to clearly indicate that your class was built based on this principles. 
+* If you want to take a step towards enhancing the competitive advantages of your school using the FastTrack method protocols, please contact me. The method is still in development, so not all processes have been fully considered yet. Together, we will devise how to make the FastTrack label a guarantee of quality, increased teacher engagement as a result of student interest, and improving the quality of services offered in the education market.
+
+
+
