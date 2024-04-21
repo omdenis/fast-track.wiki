@@ -13,7 +13,7 @@ Feel free to join FastTrack community to learn about FT-method and develop it to
 * [[Step Screening]]
 * [[Figure Screening]]
 * [[Youtube]]
-* [[Awareness]
+* [[Awareness]]
 
 **Current status: under development.** The current version of the FAST TRACK method is under development. You can participate by applying the recommended practices in your classes and by suggesting your ideas for improving the method. If any practices prove to be ineffective, please be sure to write to me for refinement or exclusion from the FAST TRACK method.
 
