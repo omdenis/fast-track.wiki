@@ -16,21 +16,30 @@ I perceive myself as a very untalented student. And I tackle my slowness and ina
 * https://www.facebook.com/groups/bachata.fast.track
 
 ## Practices
+
+There are two groups of protocols: in-class and private. The private group protocols help student to have solid framework for personal practices at home
+
+In-Class
 * [[The Next Figure]]
 * [[Role rotation]]
 * [[Step Screening]]
 * [[Figure Screening]]
+
+Private
+* [[The Next Figure]]
+* [[Baby steps]]
 * [[Youtube]]
 * [[Awareness]]
 * [[Class program]]
+
 
 **Current status: under development.** The current version of the FAST TRACK method is under development. You can participate by applying the recommended practices in your classes and by suggesting your ideas for improving the method. If any practices prove to be ineffective, please be sure to write to me for refinement or exclusion from the FAST TRACK method.
 
 ## Validation
 
-* Students: when I asked students about FastTrack protocols they were exciting and saw potential applying them.
+* Students: when I asked students about FastTrack protocols they were exciting and saw potential applying them. I've seen the fire ignite in the eyes of my classmates at such propositions. However, I want to caution that these protocols have not yet been tested, so as not to shatter expectations with the bitter truth of life.
 
-* Teachers: Here, I've felt doubt, and sometimes even conservative remarks of "I know better how to teach. If you did not catch the first time, just sign up for my class again" I fully understand that my month-long experience as a novice doesn't allow me to see the entire picture, and perhaps later I will find that FastTrack is not an effective method. However, by applying these protocols, I have already received questions from my classmates like "how do you learn so quickly?" And during one of the lessons, when the teacher demonstrated a new complex figure, he noted, "you're doing well with this" (but maybe I'm mistaking wishful thinking for reality).
+* Teachers: Here, I've felt doubt, and sometimes even conservative remarks of "I know how to teach better. If you did not catch the first time, just sign up for my class again". I fully understand that my month-long experience as a novice doesn't allow me to see the entire picture, and perhaps later I will find that FastTrack is not an effective method. However, by applying these protocols, I have already received questions from my classmates like "how do you learn so quickly?" And during one of the lessons, when the teacher demonstrated a new complex figure, he noted, "you're doing well with this" (but maybe I'm mistaking wishful thinking for reality).
 
 ## License
 
