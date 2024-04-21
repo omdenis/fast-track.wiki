@@ -10,6 +10,8 @@ The aim of the FastTrack method is to establish a renowned hallmark that can be 
 
 The FastTrack method was invented after getting 1 month of lessons from different schools and teachers. I have found that I lack some pedagogical techniques and practices that could easily enhance the quality of my participation in live classes. The proposed methods are not a guarantee of improved lesson quality; rather, they represent my hypotheses and what I intend to test in the near future. Therefore, I would be grateful if you are a teacher willing to test these methods in your classroom. Please do not hesitate to contact me.
 
+I perceive myself as a very untalented student. And I tackle my slowness and inability to grasp information quickly with diligence, repetition, and attention to details. Therefore, these protocols are developed primarily for those who lack experience in new areas of knowledge, do not have a good memory, and are as clumsy as I am.
+
 ## Links
 * https://www.facebook.com/groups/bachata.fast.track
 
