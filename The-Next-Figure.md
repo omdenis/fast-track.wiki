@@ -4,12 +4,12 @@ Attending class without prior preparation consumes valuable time with the teache
 
 ## Protocol (offline)
 
-Most of the classes are finished with demo what was leant. And has such structure
+Most classes conclude with a demonstration of what was learned and follow a structured format.
 
 1. Today's figure
 2. Demo
 
-**The next fiture** protocol suggests spend 1-2 minutes more and tramendously add value to the final part of the class
+The "Next Feature" protocol proposes dedicating an additional 1-2 minutes, significantly enhancing the value of the final segment of the class.
 
 1. Today's figure
 2. The next class figure
@@ -23,4 +23,4 @@ Most of the classes are finished with demo what was leant. And has such structur
 ## Issues
 
 * No all students will do preparation
-* No all teachers are interested to teach quicker (to have business model based on repeatable the same class several times)
+* Not all teachers are inclined to expedite teaching (to establish a business model centered around repeating the same class multiple times).
