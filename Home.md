@@ -24,6 +24,8 @@ In-Class
 * [[Role rotation]]
 * [[Step Screening]]
 * [[Figure Screening]]
+* [[Closed eyes]]
+* [[Invisible connection]]
 
 Private
 * [[The Next Figure]]
