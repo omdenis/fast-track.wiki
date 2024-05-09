@@ -48,5 +48,5 @@ Nothing special. Just ask privatly to show figure in "role rotation" mode.
 
 ## Log
 
-* 2024-05-xx Amazing experience with [VJ](https://www.facebook.com/jethwavj), [June](https://www.facebook.com/Junovitzh), [Sara](https://www.facebook.com/sara.araghi.5), [Benjamin](https://www.facebook.com/BenjaminBendtsen)... continue learning and understand "Role rotation"
+* 2024-05-xx Amazing experience with [VJ](https://www.facebook.com/jethwavj), [June](https://www.facebook.com/Junovitzh), [Sara](https://www.facebook.com/sara.araghi.5), [Benjamin](https://www.facebook.com/BenjaminBendtsen)... continue learning and understand "Role rotation"... I still don't fully understand or appreciate how teachers work their magic... But at the very least, I now know what my follower should feel.
 * 2024-03-23 Denmark's 1st Role Rotation bootcamp by [Gadir Al Saadi](https://www.facebook.com/gadirassaadi) and [Julia Pandurić](https://www.facebook.com/julia.panduric), [link](https://www.facebook.com/events/939541604325996)
