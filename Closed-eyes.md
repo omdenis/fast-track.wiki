@@ -23,6 +23,7 @@ Leader develop skills to feel a follower. Wait for signals from follower of read
 3. Do figure, any length
 
 Leader suddenly started articulate signals clearly and care about a follower x10 :-)
+Follower stopped dancing autonomously
 
 ### Leader
 
