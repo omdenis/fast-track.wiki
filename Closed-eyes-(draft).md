@@ -20,7 +20,9 @@ Leader develop skills to feel a follower. Wait for signals from follower of read
 
 1. A leader asks a follower to close eyes
 2. Follower closes the eyes
-3. Lead
+3. Do figure, any length
+
+Leader suddenly started articulate signals clearly and care about a follower x10 :-)
 
 ### Leader
 
