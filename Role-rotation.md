@@ -4,6 +4,8 @@ The Role Rotation Protocol empowers students by teaching them essential skills:
 * Establishing meaningful connections
 * Cultivating and maintaining a strong frame.
 
+Through this protocol, skills are transmitted not through explanation, but through direct experience with the bearer of these skills.
+
 ## Problem
 
 In classes, teachers often explain and correct a lot, which is a normal practice. But how can one know the taste of ice cream without ever trying it? 
