@@ -1,7 +1,8 @@
-Role Rotation protocol helps to teach students such skills:
-* leading / following
-* make connection
-* make and keep frame
+The Role Rotation Protocol empowers students by teaching them essential skills:
+
+* Leading and following seamlessly
+* Establishing meaningful connections
+* Cultivating and maintaining a strong frame.
 
 ## Problem
 
